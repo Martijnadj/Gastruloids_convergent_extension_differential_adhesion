@@ -5,7 +5,7 @@ from scipy import interpolate
 from scipy import ndimage as ndi
 import copy
 from skimage.filters import sobel
-from skimage.morphology import watershed
+from skimage.segmentation import watershed
 from scipy.ndimage import label
 import ciha
 from skimage.measure import regionprops
